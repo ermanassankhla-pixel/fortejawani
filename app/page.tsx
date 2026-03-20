@@ -61,16 +61,7 @@ export default function OneHonestApology() {
       {/* Hero Section */}
       <section className="relative flex min-h-screen flex-col items-center justify-center px-6 text-center">
         <motion.div style={{ opacity, scale }} className="z-10 max-w-4xl">
-          <motion.div
-            initial={{ opacity: 0, scale: 0.9 }}
-            animate={{ opacity: 1, scale: 1 }}
-            transition={{ duration: 1.5, ease: "circOut" }}
-            className="mb-8 inline-block"
-          >
-            <span className="rounded-full border border-white/10 bg-white/5 px-4 py-1.5 text-sm font-medium tracking-tight text-rose-200/80 backdrop-blur-sm">
-              Acknowledgment & Closure
-            </span>
-          </motion.div>
+         
           <motion.h1
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
@@ -121,7 +112,7 @@ export default function OneHonestApology() {
         <section className="py-24 md:py-32 border-y border-white/5">
           <FadeIn>
             <div className="mx-auto max-w-3xl bg-white/2 p-8 md:p-16 rounded-3xl border border-white/10 backdrop-blur-sm">
-              <p className="text-sm font-medium tracking-widest text-rose-200/60 uppercase mb-12">Dear You,</p>
+              <p className="text-sm font-medium tracking-widest text-rose-200/60 uppercase mb-12">Dear Tejaswani,</p>
               <div className="space-y-8 text-lg font-light leading-relaxed text-slate-300">
                 <p>
                   I am writing this because I finally understand that some words are better said late than never, and some silences are better respected than broken.
